@@ -1,4 +1,4 @@
-## List of known Kobalt plug-ins.
+## List of known Kobalt plug-ins
 
 | Name | Description |
 |-------------|-------------|
