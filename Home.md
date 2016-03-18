@@ -6,7 +6,7 @@
 | [Kotlin](http://beust.com/kobalt/plug-ins/index.html#java-kotlin) | Compile Kotlin sources |
 | [Apt](http://beust.com/kobalt/plug-ins/index.html#apt) | Run apt on your project |
 | [Packaging](http://beust.com/kobalt/plug-ins/index.html#packaging) | Package your artifacts in various formats |
-| [Publishing](http://beust.com/kobalt/plug-ins/index.html#publishing) | Publish your artifacts to JCenter and Github |
+| [Publishing](http://beust.com/kobalt/plug-ins/index.html#publishing) | Publish your artifacts to Bintray, JCenter and Github |
 | Retrolambda | Run Retrolambda on your project |
 | [Android](http://github.com/cbeust/kobalt-android) | Build Android applications |
 | [ANTLR](http://github.com/cbeust/kobalt-antlr)| Run ANTLR |
