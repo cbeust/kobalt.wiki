@@ -7,7 +7,7 @@
 | [Apt](http://beust.com/kobalt/plug-ins/index.html#apt) | Run apt on your project |
 | [Packaging](http://beust.com/kobalt/plug-ins/index.html#packaging) | Package your artifacts in various formats |
 | [Publishing](http://beust.com/kobalt/plug-ins/index.html#publishing) | Publish your artifacts to Bintray, JCenter and Github |
-| Retrolambda | Run Retrolambda on your project |
+| [Retrolambda](https://github.com/cbeust/kobalt-retrolambda) | Run Retrolambda on your project |
 | [Android](http://github.com/cbeust/kobalt-android) | Build Android applications |
 | [ANTLR](http://github.com/cbeust/kobalt-antlr)| Run ANTLR |
 | [line-count](https://github.com/cbeust/kobalt-line-count) | Count the lines in your source files |
