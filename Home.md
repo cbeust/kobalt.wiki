@@ -4,6 +4,7 @@
 |-------------|-------------|
 | [Java](http://beust.com/kobalt/plug-ins/index.html#java-kotlin) | Compile Java sources |
 | [Kotlin](http://beust.com/kobalt/plug-ins/index.html#java-kotlin) | Compile Kotlin sources |
+| [Groovy](http://github.com/cbeust/kobalt-groovy) | Compile Groovy sources |
 | [Apt](http://beust.com/kobalt/plug-ins/index.html#apt) | Run apt on your project |
 | [Packaging](http://beust.com/kobalt/plug-ins/index.html#packaging) | Package your artifacts in various formats |
 | [Publishing](http://beust.com/kobalt/plug-ins/index.html#publishing) | Publish your artifacts to Bintray, JCenter and Github |
