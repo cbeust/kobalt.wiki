@@ -13,7 +13,7 @@
 | [ANTLR](http://github.com/cbeust/kobalt-antlr)| Run ANTLR |
 | [line-count](https://github.com/cbeust/kobalt-line-count) | Count the lines in your source files |
 | [copy-dependencies](https://github.com/edvin/kobalt-copy-dependencies) | Copy the dependencies of your project to a directory |
-| [kobalt-jacoco](https://github.com/kmruiz/kobalt-jacoco) | JaCoCo coverage for Kotbalt |
+| [kobalt-jacoco](https://github.com/kmruiz/kobalt-jacoco) | JaCoCo coverage for Kobalt |
 | [kobalt-exec](https://github.com/ethauvin/kobalt-exec) | Command line execution plug-in for Kobalt |
 | [kobalt-ant](https://github.com/DevCharly/kobalt-ant) | Ant plug-in for Kobalt |
 | [kobalt-maven-local](https://github.com/ethauvin/kobalt-maven-local) | A plug-in to use your Maven repo settings in Kobalt |
