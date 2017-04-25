@@ -18,4 +18,5 @@
 | [kobalt-ant](https://github.com/DevCharly/kobalt-ant) | Ant plug-in for Kobalt |
 | [kobalt-maven-local](https://github.com/ethauvin/kobalt-maven-local) | A plug-in to use your Maven repo settings in Kobalt |
 | [kobalt-versioneye](https://github.com/ethauvin/kobalt-versioneye) | A plug-in to create and update projects on [VersionEye](https://www.versioneye.com/) in Kobalt |
+| [kobalt-property-file](https://github.com/ethauvin/kobalt-property-file) | A plug-in to edit property files in Kobalt |
 
